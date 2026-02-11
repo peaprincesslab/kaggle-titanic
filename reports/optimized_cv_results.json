@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-11T01:50:58.949093+00:00",
+  "model": "optimized",
+  "random_state": 42,
+  "cv_scores": [
+    0.8603351955307262,
+    0.8876404494382022,
+    0.8258426966292135,
+    0.8370786516853933,
+    0.8426966292134831
+  ],
+  "cv_mean": 0.8507187244994036,
+  "cv_std": 0.02156345356986647,
+  "submission_path": "D:\\my-git-ws\\kaggle-titanic\\submissions\\submission_optimized_20260211_015058.csv"
+}

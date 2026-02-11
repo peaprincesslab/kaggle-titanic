@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-03T14:40:02.901171+00:00",
+  "model": "Stacking(stacking)",
+  "random_state": 42,
+  "cv_scores": [
+    0.8603351955307262,
+    0.8370786516853933,
+    0.8314606741573034,
+    0.8426966292134831,
+    0.8651685393258427
+  ],
+  "cv_mean": 0.8473479379825497,
+  "cv_std": 0.013158577104158218,
+  "submission_path": "D:\\my-git-ws\\kaggle-titanic\\submissions\\submission_stacking_20260203_144002.csv"
+}

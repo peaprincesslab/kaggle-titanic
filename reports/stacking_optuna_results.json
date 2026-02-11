@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-02-11T02:54:55.270426+00:00",
+  "best_cv_accuracy": 0.8540769568765301,
+  "best_params": {
+    "lgb_num_leaves": 28,
+    "lgb_reg_alpha": 0.7082799201664848,
+    "lgb_reg_lambda": 0.13934064232926907,
+    "lgb_n_estimators": 666,
+    "lgb_learning_rate": 0.0336190864258645,
+    "rf_max_depth": 6,
+    "gb_max_depth": 6,
+    "gb_n_estimators": 258,
+    "meta_c": 0.9158530045002888,
+    "lr_c": 0.5
+  },
+  "n_trials": 40,
+  "submission_path": "D:\\my-git-ws\\kaggle-titanic\\submissions\\submission_stacking_optuna_20260211_025455.csv"
+}

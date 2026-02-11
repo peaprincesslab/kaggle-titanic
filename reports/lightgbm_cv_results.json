@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-03T14:29:12.835388",
+  "model": "LightGBM",
+  "random_state": 42,
+  "cv_scores": [
+    0.8547486033519553,
+    0.8146067415730337,
+    0.8202247191011236,
+    0.7865168539325843,
+    0.8426966292134831
+  ],
+  "cv_mean": 0.823758709434436,
+  "cv_std": 0.02367370581556514,
+  "submission_path": "D:\\my-git-ws\\kaggle-titanic\\submissions\\submission_lightgbm_20260203_142912.csv"
+}
