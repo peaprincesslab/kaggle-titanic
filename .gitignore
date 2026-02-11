@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# CatBoost 训练产出
+src/catboost_info/
+
+# 日志与临时
+*.log
+*.tmp
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Optuna 数据库（若使用持久化）
+*.db
